@@ -10,7 +10,7 @@ description: How to reach Paul Greenwood.
 </header>
 
 <ul class="list">
-    <li>Email <a href="mailto:pogrant@alumni.unc.edu">pogrant@alumni.unc.edu</a></li>
+    <li>Email <a href="mailto:poglesbyg@gmail.com">poglesbyg@gmail.com</a></li>
     <li>GitHub <a href="https://github.com/poglesbyg">github.com/poglesbyg</a></li>
     <li>LinkedIn <a href="https://www.linkedin.com/in/poglesbyg/">linkedin.com/in/poglesbyg</a></li>
 </ul>
