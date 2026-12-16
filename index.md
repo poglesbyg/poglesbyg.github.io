@@ -6,7 +6,7 @@ layout: default
     <img class="avatar" src="/assets/images/paul-greenwood-headshot-192.jpg" alt="" width="72" height="72" fetchpriority="high">
     <h1>Paul Greenwood</h1>
     <p class="lede">Health data and AI. I check whether the data and the models hold up before anyone depends on them.</p>
-    <p>Most of my work has been in clinical data. At UNC Chapel Hill's School of Medicine I built LLM tools for clinical research, working from FHIR, Epic, and clinical NLP, and earned an MPS in Bioinformatics &amp; Health Informatics. I'm now a data scientist and manager on a USDA Forest Service contract.</p>
+    <p>Most of my work has been in clinical data. At UNC Chapel Hill's School of Medicine I built LLM tools for clinical research, working from FHIR, Epic, and clinical NLP, built genomics pipelines and a readmission risk model, and earned an MPS in Biomedical and Health Informatics. I'm now a data scientist on a USDA Forest Service contract, supporting Hurricane Helene recovery for the National Forests in North Carolina.</p>
     <p>I'm skeptical of AI in the way clinical data requires. A model that scores well can still fail at its operating point, and data that looks clean can be missing what matters. I look for those failures first, and I write down what I find.</p>
 </section>
 
@@ -27,19 +27,38 @@ layout: default
     <h2>Projects</h2>
     <ul class="list">
         <li><a href="/projects#sepsis-early-warning">sepsis-early-warning</a> <span class="meta">A clinical model tested across ICUs: its AUROC held, and its alerts lost 91% of their value.</span></li>
-        <li><a href="/projects#capscan">capscan</a> <span class="meta">Audits what third-party code gains the ability to do before you accept an update.</span></li>
-        <li><a href="/projects#decidex">decidex</a> <span class="meta">Keeps a record of what was decided, and why, where AI tools working on the code will read it.</span></li>
+        <li><a href="/projects#nopeek">nopeek</a> <span class="meta">Tests whether a data pipeline leaks future information into model features.</span></li>
+        <li><a href="/projects#capscan">capscan</a> <span class="meta">Shows what new abilities a dependency update gains before you accept it.</span></li>
     </ul>
+    <p>Upstream, I've contributed to Firefox's JavaScript engine, PyHealth, Hermit OS, and Glean.js.</p>
     <p><a href="/projects">All projects &rarr;</a></p>
 </section>
 
 <section>
     <h2>Experience</h2>
-    <p>At UNC Chapel Hill's School of Medicine I worked across the clinical data stack: a cloud data warehouse and the BI layer on top of it, external feeds from health information exchanges, and the data behind federal quality reporting, where a wrong number has consequences. I evaluated AI vendors, led AI pilots, and wrote the governance framework that covered them, including data classification, stewardship, and access controls.</p>
+    <p>For the Forest Service I build Python pipelines that rank more than 1,900 damaged road segments in the Pisgah and Nantahala for recovery work, RAG systems and MCP integrations that let staff search agency records in plain language, and the OCR pipeline that feeds them scanned survey documents. I hold a Public Trust clearance.</p>
+    <p>At UNC Chapel Hill's School of Medicine I moved from research program management to building. I ran the bioinformatics core and its budgets, built genomics pipelines for the NCGenes program on UNC's Longleaf cluster, built LLM and clinical NLP tools on Epic, FHIR, and HL7, and developed a hospital readmission risk model. I also evaluated AI vendors, led AI pilots, and wrote the data governance framework that covered them, including data classification, stewardship, and access controls. Before that I managed more than 20 concurrent research projects under IRB and HIPAA requirements.</p>
     <ul class="list">
-        <li>Data Scientist / Manager <span class="meta">Leading Solutions, LLC, for the USDA Forest Service &middot; 2025&ndash;present</span></li>
-        <li>Product Manager &amp; Developer <span class="meta">UNC Chapel Hill School of Medicine &middot; 2023&ndash;2025</span></li>
-        <li>Project &amp; Program Management <span class="meta">UNC Chapel Hill School of Medicine &middot; 2019&ndash;2023</span></li>
-        <li>MPS, Bioinformatics &amp; Health Informatics <span class="meta">UNC Chapel Hill &middot; 2021&ndash;2025</span></li>
+        <li>Data Scientist <span class="meta">Leading Solutions, LLC, for the USDA Forest Service, National Forests in North Carolina &middot; Nov 2025&ndash;present</span></li>
+        <li>Product Manager &amp; Developer <span class="meta">UNC Chapel Hill School of Medicine &middot; Jan 2023&ndash;Nov 2025</span></li>
+        <li>Project Manager <span class="meta">UNC Chapel Hill School of Medicine &middot; Apr 2020&ndash;Jan 2023</span></li>
+        <li>Program Coordinator <span class="meta">UNC Chapel Hill School of Medicine &middot; Jul 2019&ndash;Apr 2020</span></li>
+    </ul>
+</section>
+
+<section>
+    <h2>Education</h2>
+    <ul class="list">
+        <li>MPS, Biomedical and Health Informatics <span class="meta">UNC Chapel Hill &middot; 2025</span></li>
+        <li>Post-Baccalaureate Certificate, Biochemistry <span class="meta">UNC Greensboro &middot; 2019</span></li>
+        <li>BA, English <span class="meta">UNC Chapel Hill &middot; 2017</span></li>
+    </ul>
+</section>
+
+<section>
+    <h2>Publications</h2>
+    <ul class="list">
+        <li><a href="https://doi.org/10.1017/cts.2026.10696">Expanding access to genomic analysis and reporting in research studies: The GENYSIS research core</a> <span class="meta">Foss KS, et al. (coauthor, as Greenwood P) &middot; <em>Journal of Clinical and Translational Science</em>, 2026</span></li>
+        <li><a href="https://doi.org/10.1038/s41586-021-03312-w">SARS-CoV-2 infection is effectively treated and prevented by EIDD-2801</a> <span class="meta">Wahl A, et al. (coauthor, as Grant P) &middot; <em>Nature</em>, 2021</span></li>
     </ul>
 </section>
