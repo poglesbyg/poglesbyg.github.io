@@ -202,6 +202,7 @@ main > section > h2 {
 .page-header .lede a, .project p a, .entry p a { text-decoration: underline; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
 
 section + .project,
+.project + section,
 .project + .project,
 .entry + .entry {
     margin-top: 2.25rem;

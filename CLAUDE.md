@@ -80,7 +80,7 @@ They have their own stylesheet and are linked from the app; leave them alone unl
 The homepage is intro, then Writing (latest three posts, automatic), then Projects (three
 picked by hand, linking to anchors on `/projects`, plus one line on upstream contributions),
 then Experience, Education, and Publications. `/projects` opens with upstream contributions
-(`#upstream`), then the user's own projects. Adding a post updates
+(`#upstream`), then the user's own projects, then a short "Smaller projects" list (`#more`). Adding a post updates
 the homepage, the Writing page, the feed, and the sitemap on its own.
 
 Positioning: "Health data and AI. I check whether the data and the models hold up before
