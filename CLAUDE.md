@@ -83,10 +83,12 @@ then Experience, Education, and Publications. `/projects` opens with upstream co
 (`#upstream`), then the user's own projects, then a short "Smaller projects" list (`#more`). Adding a post updates
 the homepage, the Writing page, the feed, and the sitemap on its own.
 
-Positioning: "Health data and AI. I check whether the data and the models hold up before
-anyone depends on them." Aimed at health data architecture and AI governance roles. The
-UNC Chapel Hill clinical background (FHIR, Epic, clinical NLP, MPS in Biomedical and Health
-Informatics) leads the bio; the USDA Forest Service role (Data Scientist via Leading
+Positioning: "Clinical ML evaluation. I test whether health data and models hold up before
+anyone depends on them." Aimed at clinical ML evaluation and model validation roles, applied
+ML in healthcare, and AI governance with hands-on evaluation (repositioned Dec 2026, away
+from health data architecture). The evaluation work (PyHealth leakage checks, sepsis transfer
+result, nopeek) leads the bio, then the UNC Chapel Hill clinical background (FHIR, Epic,
+clinical NLP, MPS in Biomedical and Health Informatics); the USDA Forest Service role (Data Scientist via Leading
 Solutions, LLC, Hurricane Helene recovery, Nov 2025 on) is the current job. Only state
 experience the user has confirmed; the source of truth is the user's resume (Dec 2026). Keep `_config.yml`'s `description` consistent with the
 homepage lede.

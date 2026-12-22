@@ -6,7 +6,7 @@ description: How to reach Paul Greenwood.
 
 <header class="page-header">
     <h1>Contact</h1>
-    <p class="lede">Open to full-time roles in health data architecture, AI evaluation, and data governance, especially in healthcare and public health.</p>
+    <p class="lede">Open to full-time roles in clinical ML evaluation and model validation, applied ML in healthcare, and AI governance that includes hands-on evaluation.</p>
 </header>
 
 <ul class="list">

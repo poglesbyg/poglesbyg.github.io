@@ -5,9 +5,9 @@ layout: default
 <section class="intro">
     <img class="avatar" src="/assets/images/paul-greenwood-headshot-192.jpg" alt="" width="72" height="72" fetchpriority="high">
     <h1>Paul Greenwood</h1>
-    <p class="lede">Health data and AI. I check whether the data and the models hold up before anyone depends on them.</p>
-    <p>Most of my work has been in clinical data. At UNC Chapel Hill's School of Medicine I built LLM tools for clinical research, working from FHIR, Epic, and clinical NLP, built genomics pipelines and a readmission risk model, and earned an MPS in Biomedical and Health Informatics. I'm now a data scientist on a USDA Forest Service contract, supporting Hurricane Helene recovery for the National Forests in North Carolina.</p>
-    <p>I'm skeptical of AI in the way clinical data requires. A model that scores well can still fail at its operating point, and data that looks clean can be missing what matters. I look for those failures first, and I write down what I find.</p>
+    <p class="lede">Clinical ML evaluation. I test whether health data and models hold up before anyone depends on them.</p>
+    <p>A model that scores well can still fail where it's used: at a new hospital, at its alert threshold, or because its features quietly read the future. I test for those failures first. I built the <a href="/projects#upstream">data leakage checks</a> now merged into PyHealth, a clinical ML library, and tested a <a href="/projects#sepsis-early-warning">sepsis model</a> across ICUs, where its AUROC held and its alerts lost 91% of their value.</p>
+    <p>The background is clinical data. At UNC Chapel Hill's School of Medicine I built LLM and clinical NLP tools on Epic, FHIR, and HL7, a readmission risk model, and genomics pipelines, evaluated AI vendors, and earned an MPS in Biomedical and Health Informatics. I'm now a data scientist on a USDA Forest Service contract, building ML pipelines and RAG systems for Hurricane Helene recovery.</p>
 </section>
 
 <section>
@@ -26,9 +26,9 @@ layout: default
 <section>
     <h2>Projects</h2>
     <ul class="list">
-        <li><a href="/projects#sepsis-early-warning">sepsis-early-warning</a> <span class="meta">A clinical model tested across ICUs: its AUROC held, and its alerts lost 91% of their value.</span></li>
+        <li><a href="/projects#sepsis-early-warning">sepsis-early-warning</a> <span class="meta">Sepsis prediction on 40,336 ICU admissions from two hospital systems, built to measure its own failures.</span></li>
         <li><a href="/projects#nopeek">nopeek</a> <span class="meta">Checks that a data pipeline never reads the future, by hiding later data and rerunning your real code.</span></li>
-        <li><a href="/projects#capscan">capscan</a> <span class="meta">Shows what new abilities a dependency update gains before you accept it.</span></li>
+        <li><a href="/projects#fhir-rag">fhir-rag</a> <span class="meta">Answers questions over FHIR patient records and cites the exact record behind each answer.</span></li>
     </ul>
     <p>Upstream, I've had changes merged into Firefox's JavaScript engine, PyHealth, the Hermit OS kernel, and uutils coreutils, with <a href="/projects#upstream">more pull requests open</a> there and in Glean.js.</p>
     <p><a href="/projects">All projects &rarr;</a></p>
