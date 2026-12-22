@@ -1,7 +1,7 @@
 ---
 title: Projects
 permalink: /projects
-description: Open-source work by Paul Greenwood, including upstream contributions to Firefox, PyHealth, and Hermit OS, clinical model evaluation, data leakage testing, FHIR retrieval, and Rust dependency auditing.
+description: Open-source work by Paul Greenwood, including upstream contributions to Firefox, PyHealth, Hermit OS, and uutils coreutils, clinical model evaluation, data leakage testing, FHIR retrieval, and Rust dependency auditing.
 ---
 
 <header class="page-header">
@@ -14,7 +14,8 @@ description: Open-source work by Paul Greenwood, including upstream contribution
     <ul class="list">
         <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=2097547">Mozilla Firefox</a> <time class="meta" datetime="2026-12">Dec 2026</time> <span class="meta">Landed. A C++ code cleanup in SpiderMonkey, Firefox's JavaScript engine, shipping in Firefox 164.</span></li>
         <li><a href="https://github.com/sunlabuiuc/PyHealth/pull/1885">PyHealth</a> <time class="meta" datetime="2026-12">Dec 2026</time> <span class="meta">Merged. Data leakage checks for the clinical ML library's benchmark tasks. They catch inputs recorded after the prediction time, patients shared across splits, and preprocessing fitted on test data, and were run on all five MIMIC-IV leaderboard tasks using the 100-patient demo data.</span></li>
-        <li><a href="https://github.com/hermit-os/uhyve/pull/1531">Hermit OS</a> <time class="meta" datetime="2026-12">Dec 2026</time> <span class="meta">Pull requests open. A fix for an ARM64 boot crash in the Uhyve hypervisor, and <a href="https://github.com/hermit-os/kernel/pull/2889">TCP keepalive support</a> for the Rust unikernel.</span></li>
+        <li><a href="https://github.com/hermit-os/kernel/pull/2889">Hermit OS</a> <time class="meta" datetime="2026-12">Dec 2026</time> <span class="meta">One merged, one open. TCP keepalive support (<code>TCP_KEEPIDLE</code>) for the Rust unikernel is merged. A <a href="https://github.com/hermit-os/kernel/pull/2910">fix for an ARM64 boot crash</a>, first written for the Uhyve hypervisor and moved into the kernel after review, is open.</span></li>
+        <li><a href="https://github.com/uutils/coreutils/pull/17716">uutils coreutils</a> <time class="meta" datetime="2026-12">Dec 2026</time> <span class="meta">One merged, two open. <code>chmod</code> now reports an invalid mode the way GNU does, checked against GNU 9.7 on 29 modes. Open: <a href="https://github.com/uutils/coreutils/pull/17713">word and width handling</a> for <code>wc</code> in single-byte locales, and <a href="https://github.com/uutils/coreutils/pull/17711">GNU behavior for <code>rm -ri</code></a> on unreadable directories.</span></li>
         <li><a href="https://github.com/mozilla/glean.js/pull/2124">Mozilla Glean.js</a> <time class="meta" datetime="2026-11">Nov 2026</time> <span class="meta">Pull request open. Moves browser tests to W3C capabilities so the project can drop a patched dependency.</span></li>
     </ul>
 </section>

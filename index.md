@@ -30,7 +30,7 @@ layout: default
         <li><a href="/projects#nopeek">nopeek</a> <span class="meta">Checks that a data pipeline never reads the future, by hiding later data and rerunning your real code.</span></li>
         <li><a href="/projects#capscan">capscan</a> <span class="meta">Shows what new abilities a dependency update gains before you accept it.</span></li>
     </ul>
-    <p>Upstream, I've had changes merged into Firefox's JavaScript engine and <a href="/projects#upstream">PyHealth</a>, and have pull requests open in Hermit OS and Glean.js.</p>
+    <p>Upstream, I've had changes merged into Firefox's JavaScript engine, PyHealth, the Hermit OS kernel, and uutils coreutils, with <a href="/projects#upstream">more pull requests open</a> there and in Glean.js.</p>
     <p><a href="/projects">All projects &rarr;</a></p>
 </section>
 
