@@ -89,7 +89,9 @@ ML in healthcare, and AI governance with hands-on evaluation (repositioned Dec 2
 from health data architecture). The evaluation work (PyHealth leakage checks, sepsis transfer
 result, nopeek) leads the bio, then the UNC Chapel Hill clinical background (FHIR, Epic,
 clinical NLP, MPS in Biomedical and Health Informatics); the USDA Forest Service role (Data Scientist via Leading
-Solutions, LLC, Hurricane Helene recovery, Nov 2025 on) is the current job. Only state
+Solutions, LLC, Hurricane Helene recovery, Nov 2025 on) is the current job. Don't say
+the sepsis model "lost 91%" of its value: the figure is superseded (utility 0.469 to 0.088, medical
+to surgical ICU, same hospital) and the sepsis repo's `DECISIONS.md` rejects percentage wording. Only state
 experience the user has confirmed; the source of truth is the user's resume (Dec 2026). Keep `_config.yml`'s `description` consistent with the
 homepage lede.
 

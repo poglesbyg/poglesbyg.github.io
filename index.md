@@ -6,7 +6,7 @@ layout: default
     <img class="avatar" src="/assets/images/paul-greenwood-headshot-192.jpg" alt="" width="72" height="72" fetchpriority="high">
     <h1>Paul Greenwood</h1>
     <p class="lede">Clinical ML evaluation. I test whether health data and models hold up before anyone depends on them.</p>
-    <p>A model that scores well can still fail where it's used: at a new hospital, at its alert threshold, or because its features quietly read the future. I test for those failures first. I built the <a href="/projects#upstream">data leakage checks</a> now merged into PyHealth, a clinical ML library, and tested a <a href="/projects#sepsis-early-warning">sepsis model</a> across ICUs, where its AUROC held and its alerts lost 91% of their value.</p>
+    <p>A model that scores well can still fail where it's used: at a new hospital, at its alert threshold, or because its features quietly read the future. I test for those failures first. I built the <a href="/projects#upstream">data leakage checks</a> now merged into PyHealth, a clinical ML library, and moved a <a href="/projects#sepsis-early-warning">sepsis model</a> from a medical to a surgical ICU, where its AUROC barely changed but its clinical utility at the same alert threshold fell from 0.47 to 0.09.</p>
     <p>The background is clinical data. At UNC Chapel Hill's School of Medicine I built LLM and clinical NLP tools on Epic, FHIR, and HL7, a readmission risk model, and genomics pipelines, evaluated AI vendors, and earned an MPS in Biomedical and Health Informatics. I'm now a data scientist on a USDA Forest Service contract, building ML pipelines and RAG systems for Hurricane Helene recovery.</p>
 </section>
 
